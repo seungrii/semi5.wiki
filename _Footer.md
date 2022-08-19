@@ -5,7 +5,7 @@
 
 [네이버](https://www.naver.com)
 
-![ㅋ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStJ661_VwO4iG6mzSlGKrrM3SD7L8iPCl7Zg&usqp=CAU)[네이버](https://www.naver.com)
+![ㅋ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStJ661_VwO4iG6mzSlGKrrM3SD7L8iPCl7Zg&usqp=CAU)(https://www.naver.com)
 
 
 **굵은글씨** 테스트
