@@ -34,4 +34,5 @@ System.out.println(a);
 
 [어쩌고](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
+# 이슈 링크
 [1번이슈](https://github.com/seungrii/semi5/issues/1)
