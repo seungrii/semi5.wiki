@@ -31,3 +31,5 @@ System.out.println(a);
 # 체크리스트
 - [ ] 비어있는 체크리스트
 - [x] 체크된 체크 박스
+
+[어쩌고](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
